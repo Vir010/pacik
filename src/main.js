@@ -37,7 +37,7 @@ scene.add(floor);
 
 const loader = new GLTFLoader();
 loader.load(
-  '/models/pacik.glb',
+  `${import.meta.env.BASE_URL}models/pacik.glb`,
   (gltf) => {
     const model = gltf.scene;
 
